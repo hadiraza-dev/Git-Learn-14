@@ -1,0 +1,54 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.brd img{
+    height: 60px;
+}
+nav{
+    background-color: aqua;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content:  space-between;
+    padding-inline: 20px;
+
+}
+.links ul{
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+   
+
+}
+ul li{
+    list-style: none;
+
+}
+li a{
+    text-decoration: none;
+}
+li select{
+    border: none;
+     padding-inline: 10px;
+     padding-block: 5px;
+     border-radius: 6px;
+   
+
+}
+button{
+     padding-inline: 10px;
+     padding-block: 5px;
+     border-radius: 6px;
+     border: none;
+}
+.sin{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /* height: 30; */
+}
+.sin img{
+    height: 40px;
+
+}
